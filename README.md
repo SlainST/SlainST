@@ -32,5 +32,13 @@
 | [**SafeNet**](https://github.com/SlainST/IBM_Z_DATAHON) | Team project for IBM Z Datathon 2026: an API on IBM LinuxONE that decides in milliseconds whether a message is delivered, censored, held or blocked. | Python |
 
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SlainST/SlainST/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SlainST/SlainST/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SlainST/SlainST/output/github-snake.svg" />
+  </picture>
+</div>
+
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt=""/>
 </div>
